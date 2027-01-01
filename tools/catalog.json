@@ -1,0 +1,28 @@
+{
+  "tracks": [
+    {
+      "id": 1001,
+      "file": "music/night-drive.mp3",
+      "title": "Night Drive",
+      "artist": "GOMAZING Demo"
+    },
+    {
+      "id": 1002,
+      "file": "music/neon-rain.mp3",
+      "title": "Neon Rain",
+      "artist": "GOMAZING Demo"
+    },
+    {
+      "id": 1003,
+      "file": "music/sunset-cruiser.mp3",
+      "title": "Sunset Cruiser",
+      "artist": "GOMAZING Demo"
+    },
+    {
+      "id": 1004,
+      "file": "music/diskoteka-avariya-novyy-god.mp3",
+      "title": "Новый год к нам мчится",
+      "artist": "Дискотека Авария"
+    }
+  ]
+}

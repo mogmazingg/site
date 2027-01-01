@@ -1,0 +1,8 @@
+# Generated for the game server by tools/build_catalog.py (rebuilt in CI)
+audio-library.tsv
+
+# Local helpers
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store
